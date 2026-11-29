@@ -1,0 +1,6 @@
+name: orgact
+runs:
+  using: composite
+  steps:
+    - run: echo orgact-ok
+      shell: bash
